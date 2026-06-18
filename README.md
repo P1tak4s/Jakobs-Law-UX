@@ -1,4 +1,4 @@
-# Jacobs Law UX
+# Jakob's Law UX
 
 A [Claude Code](https://docs.claude.com/en/docs/claude-code) **skill** that grounds UX design and
 review in **Jakob's Law of UX**:
@@ -6,10 +6,6 @@ review in **Jakob's Law of UX**:
 > Users spend most of their time on *other* sites and apps. This means users prefer a product to
 > work the same way as all the other products they already know.
 > — Jakob Nielsen, Nielsen Norman Group
-
-> **Note on the name:** the law is named after **Jakob** Nielsen, so the principle is correctly
-> "Jakob's Law." This repo keeps the "Jacobs Law UX" name by request; the skill and its content use
-> the correct spelling throughout.
 
 ## What it does
 
@@ -49,15 +45,15 @@ Clone (or copy) the `jakobs-law-ux/` skill folder into your Claude Code skills d
 
 **Personal (all projects):**
 ```bash
-git clone https://github.com/P1tak4s/Jacobs-Law-UX.git
+git clone https://github.com/P1tak4s/Jakobs-Law-UX.git
 mkdir -p ~/.claude/skills
-cp -R Jacobs-Law-UX ~/.claude/skills/jakobs-law-ux
+cp -R Jakobs-Law-UX ~/.claude/skills/jakobs-law-ux
 ```
 
 **Project-scoped (one repo):**
 ```bash
 mkdir -p .claude/skills
-cp -R Jacobs-Law-UX .claude/skills/jakobs-law-ux
+cp -R Jakobs-Law-UX .claude/skills/jakobs-law-ux
 ```
 
 The skill folder must contain `SKILL.md` at its root.
